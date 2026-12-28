@@ -15,17 +15,17 @@
 # Both halves are peripherals of a separate Shuniu receiver, which holds the
 # keymap. The halves do not type without it.
 include:
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: corne_left nice_view_adapter nice_view
     cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
     artifact-name: shuniu_left_peripheral
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: corne_right nice_view_adapter nice_view
     artifact-name: shuniu_right_peripheral
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: settings_reset
     artifact-name: settings_reset_both_halves
   # Rollback: the normal wireless Corne, with the left half as central.
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: corne_left nice_view_adapter nice_view
     artifact-name: rollback_left_central
